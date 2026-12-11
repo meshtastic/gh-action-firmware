@@ -21,6 +21,7 @@ jobs:
       fail-fast: false
       matrix:
         pio_platform:
+          - ambiq
           - esp32
           - esp32c3
           - esp32c6
@@ -38,6 +39,9 @@ jobs:
         exclude:
           # nrf54l15 support only exists on develop
           - pio_platform: nrf54l15
+            mt_branch: master
+          # ambiq support only exists on develop
+          - pio_platform: ambiq
             mt_branch: master
     uses: ./.github/workflows/docker_manifest.yml
     with:

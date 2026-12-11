@@ -27,6 +27,8 @@ case "$PLATFORM_SRC" in
 esac
 
 echo "$to_build" | while read -r env; do
+    # No env for this platform yet on the branch: nothing to preload
+    [[ -n "$env" ]] || continue
     echo "################################################"
     echo "▶️ Loading pkgs for env: $env"
     echo "################################################"

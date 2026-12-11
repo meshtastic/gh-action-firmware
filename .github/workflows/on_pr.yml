@@ -14,6 +14,7 @@ jobs:
       fail-fast: false
       matrix:
         pio_platform:
+          - ambiq
           - esp32
           - esp32c3
           - esp32c6
